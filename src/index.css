@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Be Vietnam Pro', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: #111113;
+    color: #e6e4dc;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* Bộ phông chữ chuẩn Việt Hán - Tiên Hiệp Cổ Phong không lỗi dấu (Full Vietnamese Unicode support) */
+.font-serif,
+.font-cinzel,
+.font-cophong {
+  font-family: 'Noto Serif', 'Playfair Display', Georgia, 'Times New Roman', serif !important;
+}
+
+.font-sans {
+  font-family: 'Be Vietnam Pro', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+}
+
+.font-mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace !important;
+}
+
+/* Cổ Phong - Chinese Traditional Eastern Accents */
+.chinese-seal {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #b91c1c;
+  color: #ef4444;
+  background: rgba(185, 28, 28, 0.12);
+  padding: 0.125rem 0.5rem;
+  border-radius: 0.25rem;
+  font-family: 'Noto Serif', Georgia, serif !important;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  position: relative;
+  box-shadow: inset 0 0 4px rgba(185, 28, 28, 0.3);
+}
+
+.ink-border {
+  border-color: rgba(180, 140, 90, 0.25);
+}
+
+.ink-border-hover:hover {
+  border-color: rgba(217, 169, 98, 0.6);
+}
+
+.bg-oriental-dark {
+  background-color: #121214;
+  background-image: 
+    radial-gradient(at 10% 10%, rgba(180, 140, 90, 0.06) 0px, transparent 50%),
+    radial-gradient(at 90% 90%, rgba(153, 27, 27, 0.05) 0px, transparent 50%);
+}
+
+.bg-oriental-card {
+  background: linear-gradient(145deg, #18181b 0%, #131316 100%);
+  border: 1px solid rgba(180, 140, 90, 0.22);
+  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.6);
+}
+
+.bg-oriental-card-hover {
+  transition: all 0.3s ease;
+}
+
+.bg-oriental-card-hover:hover {
+  border-color: rgba(217, 169, 98, 0.55);
+  box-shadow: 0 8px 25px -4px rgba(0, 0, 0, 0.7), 0 0 15px -4px rgba(217, 169, 98, 0.15);
+}
+
+/* Scrollbar Cổ Phong */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #121214;
+}
+::-webkit-scrollbar-thumb {
+  background: #3f3a34;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #78664e;
+}
+

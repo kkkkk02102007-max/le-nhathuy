@@ -1,0 +1,8 @@
+{
+  "name": "Remix Trình Tạo Truyện Hàng Loạt AI",
+  "description": "Ứng dụng tự động kiến tạo và viết tiểu thuyết dài kỳ hàng triệu chữ từ một đoạn tóm tắt ngắn với bộ nhớ mạch lạc không sai lệch cốt truyện.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
